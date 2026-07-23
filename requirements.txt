@@ -30,7 +30,7 @@ kombu==5.3.4
 Markdown==3.4.4
 packaging==23.2
 pexpect==4.9.0
-Pillow==10.0.1
+Pillow==12.3.0
 prompt-toolkit==3.0.41
 psycopg2-binary==2.9.9
 ptyprocess==0.7.0
