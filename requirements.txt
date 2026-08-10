@@ -11,7 +11,7 @@ click-plugins==1.1.1
 click-repl==0.3.0
 colorama==0.4.6
 dj-database-url==2.1.0
-Django==4.2.5
+Django==5.2.16
 django-bootstrap5==23.3
 django-celery-results==2.5.1
 django-debug-toolbar==4.2.0
